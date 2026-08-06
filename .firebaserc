@@ -1,0 +1,15 @@
+{
+  "projects": {
+    "default": "trailer-contremaitres"
+  },
+  "targets": {
+    "trailer-contremaitres": {
+      "hosting": {
+        "req": [
+          "req-styro"
+        ]
+      }
+    }
+  },
+  "etags": {}
+}
